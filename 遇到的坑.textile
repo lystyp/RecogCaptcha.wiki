@@ -23,3 +23,7 @@ https://www.itread01.com/content/1542619084.html
 tensorflow 
 Your CPU supports instructions that this TensorFlow binary was not compiled to use: AVX AVX2
 http://www.matools.com/lang-cht/blog/190164954
+
+5.
+python-pip升級報錯- AttributeError: 'NoneType' object has no attribute 'bytes'
+https://www.itread01.com/content/1547654287.html
