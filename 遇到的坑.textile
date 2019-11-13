@@ -18,3 +18,8 @@ URL = XXXXX
 3.
 安裝python一直遇到Could not find a version that satisfies the requirement XXXXX
 https://www.itread01.com/content/1542619084.html
+
+4.
+tensorflow 
+Your CPU supports instructions that this TensorFlow binary was not compiled to use: AVX AVX2
+http://www.matools.com/lang-cht/blog/190164954
