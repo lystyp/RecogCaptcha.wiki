@@ -23,7 +23,13 @@ https://www.itread01.com/content/1542619084.html
 tensorflow 
 Your CPU supports instructions that this TensorFlow binary was not compiled to use: AVX AVX2
 http://www.matools.com/lang-cht/blog/190164954
+Starting with TensorFlow 1.6, binaries use AVX instructions which may not run on older CPUs.
+https://www.tensorflow.org/install/pip
 
 5.
 python-pip升級報錯- AttributeError: 'NoneType' object has no attribute 'bytes'
 https://www.itread01.com/content/1547654287.html
+
+6.
+解决Cannot find reference 'xxx' in __init__.py - Python / Pycharm
+https://www.codeleading.com/article/70522361860/
