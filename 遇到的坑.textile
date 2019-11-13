@@ -14,3 +14,7 @@ URL = 'XXXXX'
 要
 URL = XXXXX
 這樣(process.env.URL == 'XXXXX')才會是true!!!
+
+3.
+安裝python一直遇到Could not find a version that satisfies the requirement XXXXX
+https://www.itread01.com/content/1542619084.html
