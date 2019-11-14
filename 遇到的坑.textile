@@ -31,5 +31,7 @@ python-pip升級報錯- AttributeError: 'NoneType' object has no attribute 'byte
 https://www.itread01.com/content/1547654287.html
 
 6.
-解决Cannot find reference 'xxx' in __init__.py - Python / Pycharm
-https://www.codeleading.com/article/70522361860/
+解决Cannot find reference 'xxx' in __init__.py
+這是pycharm的bug，用pycharm 2019.3版已經修正這個問題了
+https://github.com/tensorflow/tensorflow/issues/31973
+https://stackoverflow.com/questions/23248017/cannot-find-reference-xxx-in-init-py-python-pycharm
