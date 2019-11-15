@@ -35,3 +35,7 @@ https://www.itread01.com/content/1547654287.html
 這是pycharm的bug，用pycharm 2019.3版已經修正這個問題了
 https://github.com/tensorflow/tensorflow/issues/31973
 https://stackoverflow.com/questions/23248017/cannot-find-reference-xxx-in-init-py-python-pycharm
+
+7.“synonym of type is deprecated; in a future version of numpy, it will be understood as (type, (1,)) / '(1,)type'.” problem in TensorFlow
+tensorflow 2.0不能用最新版的numpy，太新惹，改用16.4板可
+https://stackoverflow.com/questions/57381430/synonym-of-type-is-deprecated-in-a-future-version-of-numpy-it-will-be-underst/57382914
