@@ -39,3 +39,20 @@ https://stackoverflow.com/questions/23248017/cannot-find-reference-xxx-in-init-p
 7.“synonym of type is deprecated; in a future version of numpy, it will be understood as (type, (1,)) / '(1,)type'.” problem in TensorFlow
 tensorflow 2.0不能用最新版的numpy，太新惹，改用16.4板可
 https://stackoverflow.com/questions/57381430/synonym-of-type-is-deprecated-in-a-future-version-of-numpy-it-will-be-underst/57382914
+
+8.load train好的model不能拿來predict
+'User Object' object has no attribute 'predict'
+tensorflow 有兩種存model的模式，
+https://www.tensorflow.org/tutorials/distribute/save_and_load
+      High level keras model.save and tf.keras.models.load_model
+      Low level tf.saved_model.save and tf.saved_model.load
+
+不能用low level的，因為
+https://www.tensorflow.org/api_docs/python/tf/saved_model/load
+The object returned by tf.saved_model.load is not a Keras object (i.e. doesn't have .fit, .predict, etc. methods).
+low level好像是還沒train完要繼續train用的
+
+然後存high level有一個要注意的點是，他要先set好input shape，
+我用的那個方法不是用high level 的api去train，所以不會set，要另外call high level的fit 或 predict api來讓他set model的input shape
+
+
