@@ -55,4 +55,7 @@ low level好像是還沒train完要繼續train用的
 然後存high level有一個要注意的點是，他要先set好input shape，
 我用的那個方法不是用high level 的api去train，所以不會set，要另外call high level的fit 或 predict api來讓他set model的input shape
 
-
+9.python用request去抓網站的圖片，跑很慢，
+改用request.session就快多囉~~
+但是要怎麼塞cookie呢?
+https://blog.csdn.net/falseen/article/details/46962011
