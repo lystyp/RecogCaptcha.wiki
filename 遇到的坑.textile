@@ -59,3 +59,7 @@ low level好像是還沒train完要繼續train用的
 改用request.session就快多囉~~
 但是要怎麼塞cookie呢?
 https://blog.csdn.net/falseen/article/details/46962011
+
+10.
+opencv 讀寫檔路徑不能有中文的問題
+https://www.zhihu.com/question/47184512
